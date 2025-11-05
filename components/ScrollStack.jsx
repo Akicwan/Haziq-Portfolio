@@ -5,7 +5,7 @@ export const ScrollStackItem = ({ children, itemClassName = '' }) => (
   <div
     className={`scroll-stack-card relative w-full h-80 my-8 p-12 rounded-[40px] shadow-[0_0_30px_rgba(0,0,0,0.1)] box-border origin-top will-change-transform ${itemClassName}`.trim()}
     style={{
-      backfaceVisibility: 'visible',
+      backfaceVisibility: 'hidden',
       transformStyle: 'preserve-3d'
     }}
   >
@@ -16,12 +16,12 @@ export const ScrollStackItem = ({ children, itemClassName = '' }) => (
 const ScrollStack = ({
   children,
   className = '',
-  itemDistance = 100,
+  itemDistance = 50,
   itemScale = 0.03,
-  itemStackDistance = 30,
-  stackPosition = '20%',
-  scaleEndPosition = '10%',
-  baseScale = 0.85,
+  itemStackDistance = 10,
+  stackPosition = '0%',
+  scaleEndPosition = '0%',
+  baseScale = 1,
   scaleDuration = 0.5,
   rotationAmount = 0,
   blurAmount = 0,
